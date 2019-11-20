@@ -1,0 +1,4 @@
+Semaphore：类，控制某个资源可被同时访问的个数;
+ReentrantLock：类，具有与使用synchronized方法和语句所访问的隐式监视器锁相同的一些基本行为和语义，但功能更强大
+Future：接口，表示异步计算的结果；
+CountDownLatch： 类，可以用来在一个线程中等待多个线程完成任务的类。
